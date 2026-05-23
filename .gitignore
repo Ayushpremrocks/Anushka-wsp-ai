@@ -1,0 +1,16 @@
+# Dependencies (The biggest folder, never upload this)
+node_modules/
+
+# Environment Variables (Contains your API Keys!)
+.env
+
+# WhatsApp Auth Session (Contains your WhatsApp login credentials)
+auth_info_baileys/
+
+# Logs and Debugging
+*.log
+npm-debug.log*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
